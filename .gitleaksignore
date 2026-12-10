@@ -1,0 +1,18 @@
+# Documentation placeholders/anti-pattern examples from initial dot_aictx import
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/aws-serverless-eda/references/security-best-practices.md:generic-api-key:203
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/aws-agentic-ai/cross-service/credential-management.md:generic-api-key:99
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/cloudflare/references/argo-smart-routing/README.md:curl-auth-header:13
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/cloudflare/references/argo-smart-routing/api.md:curl-auth-header:27
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/cloudflare/references/argo-smart-routing/api.md:curl-auth-header:84
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/cloudflare/references/bindings/patterns.md:generic-api-key:82
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/cloudflare/references/bindings/patterns.md:generic-api-key:182
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/cloudflare/references/pipelines/api.md:curl-auth-header:113
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:47
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:161
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:162
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:163
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:178
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:179
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:181
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/implement-design/SKILL.md:generic-api-key:182
+38c67682d9e2b9da0cf76091f63e59e7353a7b44:skills/margin-trading/references/authentication.md:curl-auth-header:87
