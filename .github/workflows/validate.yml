@@ -1,0 +1,74 @@
+name: Validate aictx content
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Whitespace check
+        run: git diff --check
+
+      - name: Forbid chezmoi attributes and templates
+        run: |
+          BAD=$(git ls-files | grep -E '(^|/)(dot_|executable_|private_)|\.tmpl$' || true)
+          if [[ -n "$BAD" ]]; then
+            echo "ERROR: Chezmoi-prefixed or template files cannot live in external archive:"
+            echo "$BAD"
+            exit 1
+          fi
+          echo "Chezmoi attribute check: PASS"
+
+      - name: Secret scan (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate JSON files
+        run: |
+          ERRORS=0
+          while IFS= read -r f; do
+            if python3 -m json.tool "$f" > /dev/null 2>&1; then
+              echo "  OK: $f"
+            else
+              echo "  FAIL: $f"
+              ERRORS=$(( ERRORS + 1 ))
+            fi
+          done < <(find . -name '*.json' -not -path './.git/*' -not -path './skills/*')
+          if [[ "$ERRORS" -gt 0 ]]; then
+            echo "JSON validation: FAIL ($ERRORS errors)"
+            exit 1
+          fi
+          echo "JSON validation: PASS"
+
+      - name: ShellCheck
+        run: |
+          sudo apt-get update && sudo apt-get install -y shellcheck
+          ERRORS=0
+          while IFS= read -r f; do
+            if ! shellcheck --severity=error "$f"; then
+              ERRORS=$(( ERRORS + 1 ))
+            fi
+          done < <(find . \( -name '*.sh' -o -name '*.bash' \) -not -path './.git/*' -not -path './skills/*' -not -path './agents/*')
+          if [[ "$ERRORS" -gt 0 ]]; then
+            echo "ShellCheck: FAIL ($ERRORS files with issues)"
+            exit 1
+          fi
+          echo "ShellCheck: PASS"
