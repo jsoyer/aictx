@@ -72,3 +72,13 @@ jobs:
             exit 1
           fi
           echo "ShellCheck: PASS"
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: aictx CLI tests
+        working-directory: cli
+        run: |
+          cargo fmt --check
+          cargo check --locked
+          cargo test --locked
