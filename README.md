@@ -1,9 +1,22 @@
-# aictx-content (`jsoyer/aictx`)
+# aictx (`jsoyer/aictx`)
 
-AI context payload (skills, agents, commands, hooks, MCP definitions, plugins, rules, `statusline.sh`, `.skill-lock.json`) deployed to `~/.aictx` on managed hosts via `chezmoi` (`jsoyer/dotfiles`).
+AI context manager CLI (`cli/`) and shared AI CLI payload (`agents/`, `commands/`, `hooks/`, `mcp/`, `plugins/`, `rules/`, `skills/`, `statusline.sh`, `.skill-lock.json`).
 
-## Deployment & Security Model
+## Layout
 
-- This repository is pulled by `jsoyer/dotfiles` via `.chezmoiexternal.toml.tmpl` as a **pinned release tarball** (`type = "archive"` with `stripComponents = 1` and `checksum.sha256`).
-- **Bump the pin in `jsoyer/dotfiles` to deploy:** changes pushed here do **not** reach hosts until a tag (e.g. `v1.0.0`) is created and a reviewed PR in `jsoyer/dotfiles` updates the tag URL and `checksum.sha256`.
-- Hooks and scripts under `~/.aictx` execute on managed hosts: keep `main` protected, never commit secrets, tailnet hostnames, or chezmoi templates (`.tmpl`) / chezmoi attribute prefixes (`dot_`, `executable_`, `private_`).
+- `cli/` — Rust CLI (`aictx`), migrated from `jsoyer/dotfiles/tools/aictx`. See [cli/README.md](cli/README.md).
+- `config/` — Default `aictx` configuration (`defaults.yaml`, `patterns.yaml`, `sources.yaml`, `profiles/`).
+- `scripts/` — Helper scripts (`enrich-frontmatter.py`, `ai-resource-dedup-report`).
+- `agents/`, `commands/`, `hooks/`, `mcp/`, `plugins/`, `rules/`, `skills/` — Shared AI CLI resources.
+
+## Building & Testing the CLI
+
+```bash
+cd cli
+cargo build --release --locked
+cargo test --locked
+```
+
+## Security Model
+
+- Keep `main` protected and never commit secrets, tailnet hostnames, or chezmoi templates (`.tmpl`) / chezmoi attribute prefixes (`dot_`, `executable_`, `private_`).
