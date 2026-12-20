@@ -5703,6 +5703,96 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/inferen-sh/skills.git",
       "updatedAt": "2026-03-13T20:23:33.295Z"
+    },
+    "tdd": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/tdd/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "show-me-your-work": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/show-me-your-work/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "blast-radius": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/blast-radius/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "architect": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/architect/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "no-prose": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/no-prose/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "interrogate": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/interrogate/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "how": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/how/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "why": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/why/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "sharpen": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/sharpen/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
+    },
+    "reframe": {
+      "installedAt": "2026-12-20T00:23:39.000Z",
+      "skillFolderHash": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+      "skillPath": "skills/reframe/SKILL.md",
+      "source": "backnotprop/pstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/pstack.git",
+      "updatedAt": "2026-12-20T00:23:39.000Z"
     }
   },
   "version": 3
